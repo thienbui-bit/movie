@@ -1,0 +1,23 @@
+body{font-family:Arial;
+    background:#fff5e6;
+    margin:0;
+    color:#333}
+    header{background:#b30000;
+        color:#ffd700;
+        text-align:center;
+        padding:20px}
+    .container{max-width:800px
+        ;margin:40px auto;
+        background:#fff;
+        border-radius:10px;padding:20px;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1)}
+    img{width:100%;
+        border-radius:10px}
+        h2{color:#b30000}
+    .back-btn{display:inline-block;
+        margin-top:20px;
+        background:#b30000;
+        color:#ffd700;
+        padding:10px 20px;
+        text-decoration:none;
+        border-radius:8px}
