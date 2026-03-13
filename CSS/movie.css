@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+   background: #fff5e6;
+  }
+
+  /* Header */
+  header {
+    background: linear-gradient(90deg, gray, #c40000);
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 500;
+    font-size: 25px;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+/* Footer */
+footer {
+    background: #111;
+    text-align: center;
+    padding: 15px;
+    font-size: 25px;
+    color: #bbb;
+  }
